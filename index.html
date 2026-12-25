@@ -137,6 +137,18 @@ textarea{display:block;width:100%;height:7rem;font:400 1.15rem/1.4 "Courier New"
 .final{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:center;margin-top:3rem}
 #respuesta{text-align:center;min-height:3em;margin-top:1.6rem;font-size:1.35rem;font-weight:600}
 
+/* Pancartas y máquina de cumplidos */
+.pancarta{padding:4.5rem 0;text-align:center;background:var(--rojo);overflow:hidden;position:relative}
+.pancarta p{font-size:clamp(1.75rem,6.6vw,4.2rem);line-height:1.08;max-width:64rem;margin:auto;transform:rotate(-1.5deg)}
+.pancarta.clara{background:#fff;color:var(--azul)}.pancarta.clara p{transform:rotate(1.2deg)}
+.pancarta.mar{background:#050a3a;color:var(--sol);padding-bottom:0}
+.pancarta.mar svg{display:block;width:min(100%,46rem);margin:1.5rem auto 0;overflow:visible}
+.maquina{max-width:52rem;margin:2.8rem auto 0}
+.pantalla{background:#fff;color:var(--noche);min-height:clamp(17rem,44vw,21rem);display:grid;place-items:center;text-align:center;padding:1.5rem 1.1rem}
+.pantalla p{font-size:clamp(1.45rem,5.8vw,2.9rem);line-height:1.12}
+.mando{text-align:center;margin-top:3rem}
+.mando p{margin-top:1.4rem;font-weight:600}
+
 /* Megafonía, música, carbón */
 .megafonia{position:fixed;inset:auto 0 0;z-index:20;height:4.5rem;background:var(--noche);color:#fff;border-top:5px solid var(--sol);display:flex;align-items:center;gap:.8rem;padding:0 .9rem;line-height:1.15}
 .megafonia svg{flex:none;width:2.5rem}
@@ -223,6 +235,17 @@ textarea{display:block;width:100%;height:7rem;font:400 1.15rem/1.4 "Courier New"
   </div>
 </section>
 
+<div class="pancarta mar">
+  <p class="gordo ancho">Tienes menos luces que una narcolancha</p>
+  <svg viewBox="0 0 700 170" aria-hidden="true">
+    <path d="M150 84H470L590 70C560 118 520 136 470 136H176C160 122 152 104 150 84Z" fill="#1c2570"/>
+    <path d="M150 84H470L590 70 583 82 474 98H153Z" fill="#2c389c"/>
+    <path d="M300 84 326 52H380L402 84Z" fill="#141c5c"/><path d="M112 66H138V122H122Z M88 66H108V122H96Z" fill="#141c5c"/>
+    <circle cx="250" cy="62" r="13" fill="#141c5c"/><path d="M230 86C230 72 270 72 270 86Z" fill="#141c5c"/>
+    <path d="M-400 128C-300 108-250 146-150 128S50 108 150 128 350 146 450 128 650 108 750 128 950 146 1100 128V180H-400Z" fill="#0f1a8a"/>
+  </svg>
+</div>
+
 <section class="caseta azul">
   <div class="toldo"></div>
   <div class="ancho juego">
@@ -252,6 +275,7 @@ textarea{display:block;width:100%;height:7rem;font:400 1.15rem/1.4 "Courier New"
       <p>SEGUNDO. Que va perdiendo.</p>
       <p>TERCERO. Que se le concede un (1) regalo, consistente en esta web, que además tendrá que agradecer.</p>
       <p>CUARTO. Que, si vuelve a quejarse, el año que viene se la regalamos impresa y sin color.</p>
+      <p>Su opinión nos importa muchísimo. Por eso la hemos guardado donde nadie pueda verla.</p>
       <p>Sin otro particular, váyase un poquito a la mierda.</p>
       <span class="sello gordo">Desestimada</span>
     </article>
@@ -267,12 +291,16 @@ textarea{display:block;width:100%;height:7rem;font:400 1.15rem/1.4 "Courier New"
   </div>
 </section>
 
+<div class="pancarta clara"><p class="gordo ancho">Te lo explicaría más despacio, pero creo que la velocidad no es el problema</p></div>
+
 <div class="ancho anuncios">
   <div class="anuncio"><h3>¿Te escuecen los regalos ajenos?</h3><p>Pomada Talufén. Aplicar en el orgullo tres veces al día. No cura, pero al menos te callas mientras te la pones.</p></div>
   <div class="anuncio"><h3>Se vende Talu</h3><p>Poco uso antes del mediodía. Precio negociable. Bueno, se regala. Mira, te pago yo la gasolina.</p></div>
   <div class="anuncio"><h3>Se busca</h3><p>Persona a la que le importe que Talu no tenga regalos. Llevamos toda la mañana y nada.</p></div>
   <div class="anuncio"><h3>Academia El Buen Perder</h3><p>Aprende a perder contra tu sobrina con dignidad. Nivel inicial. No hay otro: nadie ha pasado de ahí.</p></div>
 </div>
+
+<div class="pancarta"><p class="gordo ancho">Te daría la razón, pero entonces estaríamos equivocados los dos</p></div>
 
 <section class="caseta menta">
   <div class="toldo"></div>
@@ -309,6 +337,19 @@ textarea{display:block;width:100%;height:7rem;font:400 1.15rem/1.4 "Courier New"
       <li><svg viewBox="0 0 160 150"><g stroke="#0c1466" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M44 20H116C116 72 104 92 80 92 56 92 44 72 44 20Z" fill="#ffd21f"/><path d="M44 32H22C22 58 34 66 50 66M116 32H138C138 58 126 66 110 66M80 92V122" fill="none"/><path d="M50 122H110V146H50Z" fill="#1a2bb8"/><path d="M88 22 74 44 90 54 78 78" fill="none"/></g></svg>
         <h3>La última discusión que ganaste</h3><p>Lleva aquí la etiqueta, pero la caja está vacía.</p></li>
     </ul>
+  </div>
+</section>
+
+<section class="caseta azul" style="--t1:#ff6db3">
+  <div class="toldo"></div>
+  <div class="ancho">
+    <h2>La máquina de los cumplidos</h2>
+    <p>Dale al botón cuando necesites cariño. Está un poco averiada, como tú.</p>
+    <div class="maquina bombillas"><div class="pantalla"><p class="gordo" id="cumplido" aria-live="polite">Contigo rompieron el molde. Por seguridad.</p></div></div>
+    <div class="mando">
+      <button type="button" id="otro">Dime otra cosa bonita</button>
+      <p id="cuenta">Cumplidos recibidos: 1</p>
+    </div>
   </div>
 </section>
 
@@ -393,7 +434,7 @@ const cajas = [
   ['Otra caja. Dentro de cada Talu también hay otro llorón más pequeño.', '#ff6db3', '#0c1466'],
   ['Y otra. Llevamos ya más papel del que te mereces.', '#19c9a3', '#ffffff'],
   ['Sara habría acabado ya.', '#ffd21f', '#e3142f'],
-  ['Algo se mueve ahí dentro. Es tu dignidad, que quiere salir.', '#ffffff', '#1a2bb8'],
+  ['Vas muy bien. Para ser tú, digo.', '#ffffff', '#1a2bb8'],
   ['Esta es la última. Te lo juro por la ilusión que me hace regalarte cosas.', '#1a2bb8', '#ff6db3']
 ];
 const botonesCaja = ['Abrir la otra', 'Abrir la siguiente', 'Seguir abriendo', 'Abrir, que ya queda poco', 'Abrir la buena'];
@@ -437,7 +478,7 @@ $('disco').innerHTML = premios.map(([t, f, c], i) => {
 const resultados = [
   [160, 'Carbón. Por un pelo, ¿eh? Prueba otra vez.'],
   [110, 'Una mierda. Lo de Sara te ha pasado por delante de la cara.'],
-  [160, 'Carbón otra vez. Qué mala suerte, qué raro todo.'],
+  [160, 'Carbón otra vez. No es que tengas mala suerte, es que se te nota.'],
   [110, 'Una mierda. La ruleta está trucada, por si aún no lo habías pillado.'],
   [160, 'Carbón. Y ahí sigues, tirando. Eres el sueño de cualquier casino.']];
 let tiradas = 0, giro = 0;
@@ -458,7 +499,7 @@ $('tirar').addEventListener('click', () => {
 });
 
 /* Trituradora de recursos: no se envía nada a ningún sitio. */
-const acuses = ['Recurso recibido, leído y destruido. En otro orden.', 'Este ha durado menos que el anterior.', 'Desestimado. La máquina dice que cambies de tema.', 'La trituradora ha pedido la baja. Es por ti.'];
+const acuses = ['Recurso recibido, leído y destruido. En otro orden.', 'Qué punto de vista tan interesante. No vuelvas a compartirlo.', 'No es que no te entendamos. Es que te entendemos perfectamente.', 'La trituradora ha pedido la baja. Es por ti.'];
 let recursos = 0, triturando = false;
 $('queja').addEventListener('submit', async e => {
   e.preventDefault();
@@ -500,6 +541,48 @@ $('quejarse').addEventListener('click', () => {
   llover();
 });
 
+/* Máquina de cumplidos: salen todos antes de repetir. */
+const cumplidos = [
+  'No es que seas tonto. Es que has tenido muy mala suerte pensando.',
+  'Eres más inútil que el cenicero de una moto.',
+  'Respeto tu opinión. A ti, ya veremos.',
+  '¿A esa conclusión has llegado tú solo?',
+  'Eres el equivalente humano al gotelé.',
+  'Tienes el cerebro a estrenar. No le quites el plástico, que pierde valor.',
+  'Trabajas menos que el sastre de Tarzán.',
+  'Para lo poco que piensas, hablas muchísimo.',
+  'Te falta un golpe de microondas.',
+  'No te falta razón. Te falta todo lo demás.',
+  'Tienes menos futuro que un submarino descapotable.',
+  'Si te cayeras de tu ego a tu inteligencia, te matabas.',
+  'Seguro que algo se te da bien. Cuando lo encontremos, te avisamos.',
+  'Eres más corto que las mangas de un chaleco.',
+  'No eres el más tonto del mundo, pero reza por la salud del que va delante.',
+  'Te estoy escuchando. Lo que pasa es que me da igual.',
+  'Si los tontos volaran, a ti te darían de comer con tirachinas.',
+  'No te lo tomes como algo personal. Lo piensa todo el mundo.',
+  'Tienes menos gracia que el hilo musical de un tanatorio.',
+  'Hay tontos que nacen y tontos que se hacen. Lo tuyo ha sido un trabajo en equipo.',
+  'Me encantaría verlo desde tu punto de vista, pero no me llega la cabeza al culo.',
+  'Eres más pesado que una vaca en brazos.',
+  'Si te pagaran por pensar, deberías dinero.',
+  'Nadie nace sabiendo, pero lo tuyo ya es cabezonería.',
+  'Eres como el primer trozo del pan de molde: todos te tocan y nadie te quiere.',
+  'Qué buena idea. ¿La has tenido tú o la has pisado?',
+  'No discuto contigo porque me ganas por experiencia: llevas toda la vida siendo tonto.',
+  'Contigo rompieron el molde. Por seguridad.'];
+let bombo = [], recibidos = 1;
+$('otro').addEventListener('click', () => {
+  if (!bombo.length) {
+    bombo = cumplidos.filter(c => c !== $('cumplido').textContent);
+    for (let i = bombo.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [bombo[i], bombo[j]] = [bombo[j], bombo[i]]; }
+  }
+  $('cumplido').textContent = bombo.pop();
+  recibidos++;
+  $('cuenta').textContent = `Cumplidos recibidos: ${recibidos}${recibidos >= 10 ? '. Y tú aquí, pidiendo más.' : ''}`;
+  if (!calma) $('cumplido').animate([{ transform: 'scale(.6) rotate(-5deg)' }, { transform: 'scale(1.06) rotate(1deg)' }, { transform: 'none' }], { duration: 300, easing: 'ease-out' });
+});
+
 /* Megafonía */
 const avisos = [
   'Atención: se ha perdido un niño llorón. Responde al nombre de Talu.',
@@ -508,7 +591,9 @@ const avisos = [
   'Señora, no le dé conversación al de los regalos, que luego no se va.',
   'Recordamos que Sara sí tiene regalos. Repetimos: Sara sí.',
   'Se ofrece recompensa simbólica por no devolver a Talu.',
-  'La princesita puede pasar por taquilla a recoger su nada.'];
+  'La princesita puede pasar por taquilla a recoger su nada.',
+  'Se ha encontrado una idea en el suelo. Suponemos que no es de Talu.',
+  'Talu, si nos oyes: lo tuyo no es mala suerte, es criterio ajeno.'];
 let aviso = 0;
 setInterval(() => { $('aviso').textContent = avisos[++aviso % avisos.length]; }, 7000);
 
